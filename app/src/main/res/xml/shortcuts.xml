@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_start"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_start"
+        android:shortcutLongLabel="@string/sc_start">
+        <intent
+            android:action="com.example.screenrec.QUICK"
+            android:targetPackage="com.example.screenrec"
+            android:targetClass="com.example.screenrec.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="settings"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_settings"
+        android:shortcutLongLabel="@string/sc_settings">
+        <intent
+            android:action="com.example.screenrec.SETTINGS"
+            android:targetPackage="com.example.screenrec"
+            android:targetClass="com.example.screenrec.MainActivity" />
+    </shortcut>
+</shortcuts>

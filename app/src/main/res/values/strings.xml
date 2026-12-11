@@ -1,0 +1,5 @@
+<resources>
+    <string name="key_service_desc">Recording cholar shomoy Volume Down duibar chaple pause/resume korbe. Shudhu recording cholle volume key-ke shortcut hishebe use kore.</string>
+    <string name="sc_start">Start recording</string>
+    <string name="sc_settings">Settings</string>
+</resources>
